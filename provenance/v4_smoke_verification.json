@@ -1,0 +1,50 @@
+{
+  "notebook": {
+    "status": "verified",
+    "platform": "Kaggle",
+    "version_id": 377702452,
+    "code_cells": 34,
+    "execution_counts": "1-34",
+    "recorded_errors": 0,
+    "ordered_code_matches_uploaded_smoke_source": true,
+    "executed_sha256": "fdeba05da06fcb954c13f7fcca78514985bfec130f3d3eae6bd36441f78cf754",
+    "results_sha256": "a52d205e67fb3fba4a701100a19af73283d7cf3828f0a369f2b7e07ab58dd4c8",
+    "manuscript_evidence": false
+  },
+  "archive": {
+    "status": "verified",
+    "archive": "p10_results_v4_smoke.zip",
+    "sha256": "a52d205e67fb3fba4a701100a19af73283d7cf3828f0a369f2b7e07ab58dd4c8",
+    "run_mode": "smoke",
+    "seeds": [
+      11,
+      23
+    ],
+    "archive_files": 55,
+    "figures": 12,
+    "tables": 21,
+    "main_grid_records": 288,
+    "operating_point_records": 256,
+    "random_control_records": 128,
+    "tabular_records": 28,
+    "additional_ablation_records": 32,
+    "fixed_model_interventions": 384,
+    "deployment_records_derived_from_selections": 78,
+    "edge_deletion_evaluations": 234,
+    "feasible_operating_point_records": 162,
+    "selected_thresholds_available": 34,
+    "selected_threshold_attempts": 128,
+    "fixed_threshold_rows_below_validation_floor": 106,
+    "feasible_flag_scope": "Threshold availability; fixed_0.5 rows can be below the floor. All available validation_selected rows pass their floor.",
+    "group_confusion_rows": 648,
+    "reconstructed_metric_sets": 324,
+    "paired_comparison_records": 576,
+    "supplementary_summary_tables_recomputed": [
+      "TableS8",
+      "TableS9"
+    ],
+    "built_in_assertions": 209,
+    "scope": "Archive integrity, coverage, bounds, utility floors, confusion-derived metrics, paired arithmetic and S8/S9 split-summary/interval reconstruction; no training rerun or AUC reconstruction."
+  },
+  "manuscript_evidence": false
+}

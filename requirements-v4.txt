@@ -1,0 +1,18 @@
+# Scientific packages recorded by the full Kaggle v4 run (Linux CPU).
+# Python 3.13.18. These are recorded scientific pins, not a complete container lock.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1
+torch==2.11.0+cpu
+matplotlib==3.10.0
+joblib==1.6.0
+threadpoolctl==3.7.0
+
+# Notebook/schema/execution and legacy data helpers; not historical version claims.
+nbformat
+nbclient
+ipykernel
+PyYAML
+xlrd

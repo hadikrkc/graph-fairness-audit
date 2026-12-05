@@ -1,0 +1,10 @@
+{
+  "record_id": 23982275,
+  "doi": "10.5281/zenodo.23982275",
+  "github_archive_url": "https://github.com/hadikrkc/graph-fairness-audit/tree/v0.3.0",
+  "archive_md5_matches_zenodo": true,
+  "archive_sha256": "47fef613147b0fd9b9cc16d1df407b267f70d99a0adaca276e17a57f7e81d7b9",
+  "checked_assets": 51,
+  "matching_assets": 51,
+  "mismatches": []
+}

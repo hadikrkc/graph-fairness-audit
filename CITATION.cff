@@ -8,7 +8,7 @@ authors:
   - family-names: Tiwari
     given-names: Yash
 license: MIT
-version: "0.3.0"
+version: "0.4.0"
 doi: 10.5281/zenodo.23982274
 identifiers:
   - type: doi
@@ -16,9 +16,9 @@ identifiers:
     description: Concept DOI for all versions
   - type: doi
     value: 10.5281/zenodo.23982275
-    description: DOI of version 0.3.0
+    description: Archived source release v0.3.0 (not the DOI of v0.4.0)
 repository-code: "https://github.com/hadikrkc/graph-fairness-audit"
-date-released: "2026-11-04"
+date-released: "2026-12-05"
 keywords:
   - fair graph learning
   - graph neural networks

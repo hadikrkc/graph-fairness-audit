@@ -1,0 +1,122 @@
+Extracted stdout/stderr stream outputs, in notebook cell order. Source: downloaded executed Kaggle v4 notebook.
+
+Group Mozzarella | QUICK=False | workers=2 | Kaggle=True | outputs -> /tmp/p10_v4_4ioqyu4l/p10_outputs
+python 3.13.18 | numpy 2.1.3 | pandas 2.3.3 | sklearn 1.6.1 | torch 2.11.0+cpu | cpus 4
+
+[0.1 min] saved TableS1_data_provenance
+
+German Attribute 9 codes: {'A91': 50, 'A92': 310, 'A93': 548, 'A94': 92} (A95 absent)
+Credit: 5000 records | ID SHA-256 d7873e5f2f1e25d2f7f1c46b3283b73e3f32a7d14037265146b1292a4351722f
+
+[0.1 min] saved TableS2_cohorts_group_support
+
+German: node features (1000, 57), associated fields (primary split) -> ['age', 'employment_since', 'housing']
+Credit: node features (5000, 75), associated fields (primary split) -> ['PAY_2', 'AGE', 'PAY_3']
+
+[0.1 min] tabular references: starting 10 jobs
+
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:   13.7s
+[Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:   18.8s
+[Parallel(n_jobs=2)]: Done  10 out of  10 | elapsed:   47.4s finished
+
+tabular references: 10 jobs in 0.8 min
+[0.9 min] construction grid: starting 30 jobs
+
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:  3.5min
+[Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  8.1min
+[Parallel(n_jobs=2)]: Done   9 tasks      | elapsed: 17.2min
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed: 28.1min
+[Parallel(n_jobs=2)]: Done  21 tasks      | elapsed: 32.3min
+[Parallel(n_jobs=2)]: Done  30 out of  30 | elapsed: 37.5min finished
+
+construction grid: 30 jobs in 37.5 min
+grid runs: 1080 | random-matched: 720 | ablation: 80 | interventions: 1280
+
+[38.4 min] saved Table01_RQ1_graph_multiverse_statistics
+
+[38.5 min] saved Fig01_RQ1_gain_heatmap
+
+[38.5 min] saved Fig02_RQ1_specification_curve
+
+[38.5 min] saved Table02A_RQ1_construction_envelope
+
+[38.5 min] saved Table02B_RQ1_rank_stability_variance
+
+[38.5 min] saved Table03_RQ2_associated_field_screening
+
+[38.5 min] saved Fig03_RQ2_excess_sensitive_homophily
+
+[38.6 min] saved Fig04_RQ2_sensitive_probe_propagation
+
+[38.6 min] saved Table04_RQ2_crossed_feature_topology_ablation
+
+[38.6 min] saved Fig05_RQ3_legitimacy_rank_ecdf
+
+[38.6 min] saved Table05_RQ3_admissibility_audit_card
+
+[38.6 min] saved Fig06_RQ3_admissible_vs_random_retrained
+
+[38.6 min] saved Table06_RQ3_fixed_model_edge_interventions
+
+[38.6 min] saved Table07_RQ4_validation_locked_selection
+
+[38.7 min] saved Fig07_RQ4_validation_test_agreement
+
+[38.7 min] saved Fig08_RQ4_utility_budget_sensitivity
+
+[38.7 min] saved Table08_RQ4_selection_stability_and_regret
+
+[38.7 min] deployment: starting 10 jobs
+
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:  2.4min
+[Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  4.8min
+[Parallel(n_jobs=2)]: Done  10 out of  10 | elapsed:  7.2min finished
+
+deployment: 10 jobs in 7.2 min
+deployment runs: 210 | stress evaluations: 2100
+
+[45.9 min] saved Fig09_RQ5_transductive_to_inductive
+
+[45.9 min] saved Fig10_RQ5_edge_deletion_robustness
+
+[45.9 min] saved Table09_RQ5_cross_dataset_agreement
+
+[47.9 min] saved Table10_RQ5_persistence_matrix
+
+[47.9 min] saved TableS3_reference_configuration_results
+
+[47.9 min] saved TableS4_method_verification
+
+[47.9 min] saved TableS5_RQ3_paired_audit_controls
+
+[47.9 min] saved TableS6_RQ4_controlled_selector_ablation
+
+[47.9 min] saved TableS7_RQ2_topology_only_probe
+
+Credit_full30000: 30000 records | ID SHA-256 5bc81dbc42fe0b86fd1c103f37dfa3de5bd7e8a1767fd1bd4a2471aa8be7a06e
+[48.0 min] Credit cohort and threshold sensitivity: subset_5000, split 11
+[49.5 min] Credit cohort and threshold sensitivity: subset_5000, split 23
+[51.3 min] Credit cohort and threshold sensitivity: subset_5000, split 37
+[52.7 min] Credit cohort and threshold sensitivity: subset_5000, split 47
+[54.4 min] Credit cohort and threshold sensitivity: subset_5000, split 59
+[56.2 min] Credit cohort and threshold sensitivity: full_30000, split 11
+[79.4 min] Credit cohort and threshold sensitivity: full_30000, split 23
+[101.7 min] Credit cohort and threshold sensitivity: full_30000, split 37
+[126.3 min] Credit cohort and threshold sensitivity: full_30000, split 47
+[147.1 min] Credit cohort and threshold sensitivity: full_30000, split 59
+
+[172.3 min] saved TableS10_credit_group_error_rates
+
+[172.3 min] saved TableS9_credit_paired_comparisons
+
+[172.3 min] saved TableS8_credit_operating_points
+
+[172.4 min] saved Fig11_credit_cohort_sensitivity
+
+[172.4 min] saved Fig12_credit_threshold_comparison
+
+33 figures and tables | ZIP: /kaggle/working/p10_results_v4.zip | elapsed: 172.4 min
+

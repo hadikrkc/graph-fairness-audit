@@ -1,0 +1,18 @@
+{
+  "verification_date": "2026-12-05",
+  "scope": "Release checks after downloading the completed full Kaggle run; no second full training execution.",
+  "existing_unittests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 6,
+    "failed": 0
+  },
+  "legacy_verifier": "scripts/07_verify_repository.py passed; its historical public-access fields are not live v4 checks",
+  "pdf_visual_inspection": {
+    "figures": 12,
+    "method": "Poppler rasterization at 115 dpi; all twelve inspected as contact sheets, with Figures 4 and 12 inspected at larger size",
+    "result": "No missing/blank panels or clipped plot content detected. Figure 12 has closely placed labels at nearby operating points; CSV counts remain the authoritative values. Manuscript layout may separate those labels.",
+    "historical_outputs_modified": false
+  },
+  "source_and_results": "34 ordered code cells match; no error outputs; full result verifier passed; all 51 protected historical assets unchanged",
+  "readiness_scope": "Execution and artifact verification for manuscript drafting; not journal acceptance or an independent clean-environment retraining."
+}

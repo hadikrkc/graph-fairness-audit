@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-09",
+  "timezone": "Europe/Berlin",
+  "scope": "Local documentation correction and artifact integrity; no training, fresh install, or public publication performed.",
+  "verification_script": "scripts/07_verify_repository.py",
+  "source_code_cell_equality": "verified locally; 33 cells; remote versions unverified",
+  "archive_local_tree_identity": "verified locally; 47 files; independent remote archive bytes unverified",
+  "utility_floor_checks": {
+    "German": {
+      "choices": 15,
+      "relaxed": 6,
+      "max_shortfall_below_floor_pp": 8.595238095238102,
+      "max_loss_from_reference_pp": 10.595238095238102
+    },
+    "Credit": {
+      "choices": 15,
+      "relaxed": 1,
+      "max_shortfall_below_floor_pp": 3.4673568169712183,
+      "max_loss_from_reference_pp": 5.467356816971218
+    }
+  },
+  "table5_credit_full_k15": {
+    "IER": 0.217,
+    "retained_share": 0.742,
+    "approx_combined_rejection": 0.258
+  },
+  "credit_subset_id_count": 5000,
+  "credit_subset_id_sha256": "d7873e5f2f1e25d2f7f1c46b3283b73e3f32a7d14037265146b1292a4351722f",
+  "public_resources": {
+    "status": "unverified",
+    "urls": [
+      "https://github.com/hadikrkc/graph-fairness-audit",
+      "https://zenodo.org/records/23982275",
+      "https://www.kaggle.com/code/hadikrkc/p10-graph-fairness-audit?scriptVersionId=365706511"
+    ],
+    "attempts": [
+      "Web retrieval did not retrieve requested content.",
+      "Direct unauthenticated GitHub/Zenodo API and Kaggle requests failed DNS resolution in the execution environment."
+    ],
+    "remote_bytes_compared": false,
+    "links_proven_broken": false
+  },
+  "unresolved": [
+    "Public access/version identity and independently downloaded archive comparison",
+    "Historical Figure 5 edge-rank samples and Table 10 person-level predictions",
+    "Complete historical dependency versions and clean-install/full rerun",
+    "Independent local/Kaggle numerical comparison",
+    "Current public accessibility/content of the user-supplied shared conversation URL"
+  ],
+  "historical_provenance_modified": false,
+  "preserved_original_proposal_sha256": "6122236e906f6c53fb95d3eb7b95cb5d05a3539aa3daf9596781b654d24162cd",
+  "repository_verifier_result": {
+    "status": "verified",
+    "code_cells": 33,
+    "primary_output_files": 47,
+    "checksummed_assets": 51,
+    "built_in_checks": 828,
+    "markdown_links": "valid",
+    "canonical_rqs": "unchanged",
+    "version": "0.3.0"
+  },
+  "historical_public_fields_note": "The verifier reads access flags from kaggle_v3.json. Those fields are historical and do not verify current public access.",
+  "S6_feasible_counts": [
+    {
+      "dataset": "German",
+      "method": "GCN-SP",
+      "feasible_splits": 4,
+      "total_splits": 5
+    },
+    {
+      "dataset": "German",
+      "method": "GCN-EO",
+      "feasible_splits": 2,
+      "total_splits": 5
+    },
+    {
+      "dataset": "German",
+      "method": "CFA-GCN",
+      "feasible_splits": 3,
+      "total_splits": 5
+    },
+    {
+      "dataset": "Credit",
+      "method": "GCN-SP",
+      "feasible_splits": 5,
+      "total_splits": 5
+    },
+    {
+      "dataset": "Credit",
+      "method": "GCN-EO",
+      "feasible_splits": 5,
+      "total_splits": 5
+    },
+    {
+      "dataset": "Credit",
+      "method": "CFA-GCN",
+      "feasible_splits": 4,
+      "total_splits": 5
+    }
+  ],
+  "existing_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 6,
+    "failed": 0,
+    "scope": "Existing schema, integrity and synthetic HGB/selector controls; not a full experimental training rerun."
+  },
+  "corrected_package_work_review": {
+    "evidence_source": "Review response pasted by user in this conversation; preserved verbatim with a packaging provenance preface.",
+    "response_file": "docs/review_history/corrected_package_work_review_2026-11-09.md",
+    "reviewed_archive_sha256": "8ff6ecb3e8d32e0752f0d212b6c3652dd46223e3f016f42c36bc3ad23c517fba",
+    "reviewed_file_count": 101,
+    "reviewed_manifest_entries": 100,
+    "verdict": "READY WITH MINOR ISSUES",
+    "reported_new_technical_blockers": false,
+    "share_url": "https://chatgpt.com/share/6af21979-6eb8-83eb-ad46-29c327cf3d27",
+    "share_url_source": "user supplied",
+    "share_url_current_access_verified": false,
+    "share_url_access_attempt": "Web retrieval returned Cache miss; content was not obtained.",
+    "final_handoff_changes": "Added supplied review response and actual conversation URL; updated administrative statuses and checksums. No experimental artifacts changed."
+  }
+}

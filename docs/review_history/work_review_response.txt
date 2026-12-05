@@ -1,0 +1,115 @@
+The review is complete. **The supplied run supports beginning the write-up, with corrections and explicit limitations.** I found no blocking defect requiring another training run for the current exploratory claims.
+
+[Download the full technical review](https://chatgpt.com/library?file_id=libfile_c1646fd7da408191b0f675086e6d8166&account_id=personal). It includes the complete inventory, exact artifact filenames, methodological findings and verification details.
+
+**A. Evidence-based assessment**
+
+All eight attachments were readable:
+
+| Attachment | Inspection performed |
+|---|---|
+| Executed notebook | All 33 code cells, markdown, recorded outputs and execution metadata |
+| `p10_results.zip` | All 47 files: 10 PDF figures, 18 tables, 15 raw CSVs and four supporting files |
+| Proposal | Extracted text, captions and tables; dummy outputs excluded from empirical analysis |
+| README, reproducibility and research-design documents | Full supplied text, compared against implementation |
+| Requirements | Dependency coverage and instructions; installation was not tested |
+| `kaggle_v3.json` | Parsed provenance, hashes and execution/access records |
+
+The GitHub, Zenodo and Kaggle resources could not be retrieved reliably during this review. **Their contents remain unverified here; this does not establish that the links are broken.** The complete repository, separate output-free source notebook, repository verification scripts and local-comparison outputs were not attached.
+
+What I independently checked or executed:
+
+- Confirmed sequential execution counts **1–33**, no recorded error outputs, full-mode configuration and recorded completion.
+- Confirmed the executed notebook’s SHA-256 matches `kaggle_v3.json`.
+- Checked expected experiment keys, duplicates, missing records, metric bounds and relevant non-finite values.
+- Reproduced **14 complete tables**, plus all split-derived summaries and indicators in `Table10_RQ5_persistence_matrix.csv`.
+- Reproduced all selector decisions, controlled-selector contrasts, paired audit controls and `key_findings.md`.
+- Regenerated nine figures from archived raw records; their rendered pixels matched the originals at the comparison resolution. Visually inspected all ten PDFs.
+- Ran **14 lightweight synthetic checks** of graph constraints, query isolation, query independence, tie handling and metric scales. All passed.
+
+**I did not rerun training**, refit preprocessing/probes on the original data, install the recorded environment, recompute the person-bootstrap intervals, or verify the local/Kaggle comparison independently.
+
+The principal empirical record counts agree with the implemented design:
+
+| Record type | Expected | Observed |
+|---|---:|---:|
+| Main-grid model records | 1,080 | 1,080 |
+| Random-control model records | 720 | 720 |
+| Tabular records | 70 | 70 |
+| Additional ablation fits | 80 | 80 |
+| Fixed-model interventions | 1,280 | 1,280 |
+| Deployment fits | 210, derived from selected recipes | 210 |
+| Edge-deletion evaluations | 2,100 | 2,100 |
+
+No duplicate experiment keys or missing expected combinations were found. Stored performance/gap metrics were finite and within their declared scales. Intentional blanks—such as controlled-selector abstentions—were distinguished from missing experiments.
+
+`TableS4_method_verification.csv` correctly totals **828 checks**: 90 admissibility, 240 fixed-control budget, 270 symmetry/self-loop, 47 inductive-isolation, 180 retraining-budget and one aggregate transductive-reproduction check.
+
+These checks establish narrow implementation properties. They do **not** independently prove correct source labels, absence of every leakage pathway, valid population inference, complete FCLCA reproduction or cross-environment reproducibility.
+
+**B. RQ-to-evidence coverage matrix**
+
+Execution numbers below refer to notebook `execution_count`. Full filenames and mappings appear in the linked report and `manifest.csv`.
+
+| RQ | Implementation and evidence | Defensible answer |
+|---|---|---|
+| **RQ1: Construction dependence** | “Construction dependence of fairness gains,” **[9–12]**; `Fig01_RQ1_gain_heatmap.pdf`, `Fig02_RQ1_specification_curve.pdf`; Tables 01, 02A, 02B and S3 | Gains vary materially with recipe and split. Across methods, recipe-mean gains range **−8.166 to +14.190 pp in German**, and **−2.623 to +6.730 pp in Credit**. All six dataset/method combinations have within-split sign reversals in 5/5 splits. However, Credit GCN-SP has positive means across all 27 recipes: distinguish split reversals from reversals of recipe means. No general tabular utility advantage is established. |
+| **RQ2: Recoverable group information** | Screening/probes/ablation **[4,7,13–16,31]**; Figures 03–04; `Table03_RQ2_associated_field_screening.csv`, `Table04_RQ2_crossed_feature_topology_ablation.csv`, S7 | Excluding the group field leaves recoverable group information. Propagation does not universally amplify it: unaware-union AUC changes **0.602→0.586 in Credit**, **0.731→0.723 in German**. Feature and topology pruning have heterogeneous effects. S7 measures limited structural descriptors, not all information encoded in topology. |
+| **RQ3: Edge admissibility** | Graph constraints and controls **[5,7,17–20,31]**; Figures 05–06; `Table05_RQ3_admissibility_audit_card.csv`, `Table06_RQ3_fixed_model_edge_interventions.csv`, S5 | Constraints detect violations of declared construction rules. Effects beyond random edge-count reduction vary. German full/GCN-EO retraining has paired audit-minus-random EOdds **−3.89 ± 2.00 pp**. All eight Credit retraining contrasts have descriptive intervals including zero. A universal fairness advantage is unsupported. |
+| **RQ4: Validation-locked selection** | Policies and diagnostics **[21–25,31]**; Figures 07–08; `Table07_RQ4_validation_locked_selection.csv`, `Table08_RQ4_selection_stability_and_regret.csv`, S6 | **Adequately answered as negative/unstable.** Validation–test EOdds rank agreement is approximately **0.00 German**, **−0.10 Credit**. The audit selector does not establish general superiority. S6 usefully separates family restriction from minimax selection, conditional on feasibility. |
+| **RQ5: Persistence** | Deployment/refitting, deletion and portability **[26–30]**; Figures 09–10; `Table09_RQ5_cross_dataset_agreement.csv`, `Table10_RQ5_persistence_matrix.csv` | Only **two of 30** dataset×method×condition entries meet the declared GCN persistence rule; both are German full-graph transductive anchors. None meets the MLP/HGB rule. Cross-dataset sign agreement is **78% / 56% / 37%** for SP/EO/CFA. This is recipe portability across different group definitions, not replication of a common demographic effect. |
+
+Material proposal deviations are additions: HGB, three retraining random draws, separately matched controls for each fixed-model filter, and supporting Tables S5–S7. The proposal still describes older controls and pre-execution feasibility. Record these as **dated design amendments**, while retaining its dummy outputs as illustrations only.
+
+**C. Issues and required actions**
+
+“Medium” indicates a material interpretation or reproducibility issue, not a confirmed blocking training defect.
+
+| Severity / status | Exact evidence location | Consequence and required action | Rerun? |
+|---|---|---|---|
+| **Medium — confirmed design discrepancy** | Proposal §§5.1 M7/M10, 5.2, 7.2 versus notebook **[6–8,31]** | The proposal understates implemented comparators/controls. Add an amendment record and describe executed v3 accurately. | **No** |
+| **Medium — confirmed metric ambiguity** | **[5] `audit()`**; `Table05_RQ3_admissibility_audit_card.csv`; Figure 05 | `IER` counts **rank-rule violations only**, not all rejected edges. Credit full/k15 has IER **0.217**, versus combined removal approximately **0.258**. Define denominators and label combined rejection separately. | **No** |
+| **Medium — confirmed policy limitation** | **[21]**; `selections.csv`; Table 07 | The 2 pp floor is method-relative and can be relaxed. Audit relaxation occurs in **6/15 German** and **1/15 Credit** choices. German seed59/GCN-EO misses its floor by **8.595 pp**. Report these explicitly; avoid a hard utility guarantee. | **No** for current policy |
+| **Medium — confirmed deployment qualification** | **[21,26]**; `research_design.md` | Inductive refitting evaluates recipes selected transductively. Describe this precisely; do not claim fully inductive recipe selection. | **No** for current scope |
+| **Medium — confirmed group-information/model scope** | **[6] `fit()` and `counterfactual_views()`** | Transductive CFA uses held-out group categories; full graphs also use groups in distances. Disclose this separately from feature-only transduction. State row-mean propagation and CFA approximation. | **No** for disclosed scope |
+| **Medium — confirmed artifact gap** | **[8] `EDGES`**, **[26] `PREDS`**, **[30] bootstrap** | Edge-rank samples and person-level predictions are not persisted. Figure 5 and bootstrap intervals cannot be independently recalculated from archived CSVs alone. Export these records when available; state the present verification limit. | **No** for drafting; reconstruction may require graph rebuilding or selected-model inference/refitting |
+| **Medium — unverified external provenance** | `kaggle_v3.json`; README repository paths and commands | Separate source equality, repository/archive identity and local comparison claims remain unverified. Supply/check those assets before external submission. | **No training rerun** merely to verify assets |
+| **Low — incomplete environment lock** | `requirements.txt`, `environment.json` | Several scientific/runtime dependencies are unpinned or unrecorded. Provide a complete environment specification; do not invent historic versions. | Clean-install testing needed for a stronger reproducibility claim |
+| **Medium — established uncertainty limitation** | **[1] `ci()`**, **[12] η²**, **[30] persistence**, Table S6 | Five overlapping splits are not independent replications. Keep intervals/persistence descriptive; report feasibility-conditioned sample sizes and conditional bootstrap scope. | **No** for exploratory claims |
+
+Methodological inspection found training-only encoding/scaling and screening, including preprocessing inside inner screening folds. No direct test-outcome use was found in graph construction, training losses or deployable selection. Main-grid use of held-out features is permitted by the declared transductive design.
+
+The inductive operator prevents query feedback and query-query edges. Its degree cap applies to the reference graph, not aggregate incidence from an arbitrary stream of deployment queries.
+
+Matched random controls correctly match edge count. They do not preserve degree sequence or connectivity, and CFA’s repaired augmented views need not preserve base-graph admissibility. Interpret contrasts accordingly.
+
+**D. Supported claims and claims to avoid**
+
+Supported conclusions include:
+
+- Construction and split choices materially affect measured gains.
+- Removing group-defining fields does not eliminate recoverable group information.
+- Constraint effects beyond density reduction are heterogeneous.
+- RQ4 provides a substantive negative or unstable result.
+- Persistent improvements are limited under the declared descriptive criterion.
+- Graph-free references are necessary; general graph-model utility superiority is not established.
+
+Avoid claims that:
+
+- The audit selector consistently improves fairness within a hard 2 pp budget.
+- Construction dominates method effects on both datasets: Credit EOdds marginal η² is **0.065 construction versus 0.085 method**.
+- Propagation always amplifies group information, or admissibility eliminates it.
+- German measures verified female/male disparities.
+- CFA-GCN reproduces or refutes complete FCLCA.
+- The intervals establish population significance, equivalence or absence of harm.
+- The experiments establish causal fairness, legal compliance or production suitability.
+
+Keep the local environment comparison separate and identify it as documented rather than independently verified by this review.
+
+**E. Final verdict**
+
+**READY WITH MINOR ISSUES — write-up may proceed; the required corrections and disclosures are listed above.**
+
+No mandatory training rerun was identified for the current exploratory questions and bounded claims. This assessment concerns technical sufficiency for drafting. It does not certify novelty, journal acceptance or the publication readiness of a manuscript that has not yet been written.
+
+Independent technical inspection and recomputation from the supplied Kaggle artifacts found the five research questions adequately covered and the stored aggregate results internally consistent. The project can proceed to manuscript drafting with the stated methodological and reproducibility limitations. This assessment did not rerun model training and does not constitute journal acceptance or manuscript publication readiness.

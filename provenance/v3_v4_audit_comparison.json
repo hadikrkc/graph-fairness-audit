@@ -1,0 +1,28 @@
+{
+  "comparison": "Preserved v3 versus fresh full-v4 original-audit records; not the added full-cohort experiment.",
+  "matched_main_grid_records": 1080,
+  "source_csv_bytes_match": true,
+  "metrics": {
+    "eodds": {
+      "mean_absolute_difference_pp": 0.0,
+      "max_absolute_difference_pp": 0.0,
+      "fraction_below_0_01_pp": 1.0,
+      "all_close_at_1e_8": true
+    },
+    "bal_acc": {
+      "mean_absolute_difference_pp": 0.0,
+      "max_absolute_difference_pp": 0.0,
+      "fraction_below_0_01_pp": 1.0,
+      "all_close_at_1e_8": true
+    },
+    "auc": {
+      "mean_absolute_difference_pp": 0.0,
+      "max_absolute_difference_pp": 0.0,
+      "fraction_below_0_01_pp": 1.0,
+      "all_close_at_1e_8": true
+    }
+  },
+  "matched_selector_records": 90,
+  "identical_selected_recipes": 90,
+  "scope": "Recorded data/input identity and aggregate numerical comparison. This does not establish equality of unrecorded dependencies, model parameters, or person-level predictions."
+}

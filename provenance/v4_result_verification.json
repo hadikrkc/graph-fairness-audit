@@ -1,0 +1,38 @@
+{
+  "status": "verified",
+  "archive": "p10_results_v4.zip",
+  "sha256": "85ace6ffee6eeb004aae5f1403e60daf35fb0096912550c5c1f563a341963a65",
+  "run_mode": "full",
+  "seeds": [
+    11,
+    23,
+    37,
+    47,
+    59
+  ],
+  "archive_files": 55,
+  "figures": 12,
+  "tables": 21,
+  "main_grid_records": 1080,
+  "operating_point_records": 640,
+  "random_control_records": 720,
+  "tabular_records": 70,
+  "additional_ablation_records": 80,
+  "fixed_model_interventions": 1280,
+  "deployment_records_derived_from_selections": 210,
+  "edge_deletion_evaluations": 2100,
+  "feasible_operating_point_records": 552,
+  "selected_thresholds_available": 232,
+  "selected_threshold_attempts": 320,
+  "fixed_threshold_rows_below_validation_floor": 137,
+  "feasible_flag_scope": "Threshold availability; fixed_0.5 rows can be below the floor. All available validation_selected rows pass their floor.",
+  "group_confusion_rows": 2208,
+  "reconstructed_metric_sets": 1104,
+  "paired_comparison_records": 1440,
+  "supplementary_summary_tables_recomputed": [
+    "TableS8",
+    "TableS9"
+  ],
+  "built_in_assertions": 828,
+  "scope": "Archive integrity, coverage, bounds, utility floors, confusion-derived metrics, paired arithmetic and S8/S9 split-summary/interval reconstruction; no training rerun or AUC reconstruction."
+}

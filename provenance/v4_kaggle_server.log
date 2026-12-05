@@ -1,0 +1,133 @@
+10.2s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.2s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.2s 3 0.00s - to python to disable frozen modules.
+10.2s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.0s 7 0.00s - to python to disable frozen modules.
+11.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+21.0s 9 Group Mozzarella | QUICK=False | workers=2 | Kaggle=True | outputs -> /tmp/p10_v4_4ioqyu4l/p10_outputs
+21.0s 10 python 3.13.18 | numpy 2.1.3 | pandas 2.3.3 | sklearn 1.6.1 | torch 2.11.0+cpu | cpus 4
+24.3s 11 [0.1 min] saved TableS1_data_provenance
+24.6s 12 German Attribute 9 codes: {'A91': 50, 'A92': 310, 'A93': 548, 'A94': 92} (A95 absent)
+24.7s 13 Credit: 5000 records | ID SHA-256 d7873e5f2f1e25d2f7f1c46b3283b73e3f32a7d14037265146b1292a4351722f
+24.7s 14 [0.1 min] saved TableS2_cohorts_group_support
+26.5s 15 German: node features (1000, 57), associated fields (primary split) -> ['age', 'employment_since', 'housing']
+28.2s 16 Credit: node features (5000, 75), associated fields (primary split) -> ['PAY_2', 'AGE', 'PAY_3']
+28.5s 17 [0.1 min] tabular references: starting 10 jobs
+28.5s 18 [Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+28.5s 19 
+28.5s 20 [Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+42.3s 21 [Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:   13.7s
+42.3s 22 
+42.3s 23 [Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:   13.7s
+47.4s 24 [Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:   18.8s
+47.4s 25 
+47.4s 26 [Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:   18.8s
+76.1s 27 [Parallel(n_jobs=2)]: Done  10 out of  10 | elapsed:   47.4s finished
+76.1s 28 
+76.1s 29 [Parallel(n_jobs=2)]: Done  10 out of  10 | elapsed:   47.4s finished
+76.9s 30 tabular references: 10 jobs in 0.8 min
+76.9s 31 [0.9 min] construction grid: starting 30 jobs
+77.1s 32 [Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+77.1s 33 
+77.1s 34 [Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+288.1s 35 [Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:  3.5min
+288.1s 36 
+288.1s 37 [Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:  3.5min
+561.1s 38 [Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  8.1min
+561.1s 39 
+561.1s 40 [Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  8.1min
+1109.7s 41 [Parallel(n_jobs=2)]: Done   9 tasks      | elapsed: 17.2min
+1109.7s 42 
+1109.7s 43 [Parallel(n_jobs=2)]: Done   9 tasks      | elapsed: 17.2min
+1763.7s 44 [Parallel(n_jobs=2)]: Done  14 tasks      | elapsed: 28.1min
+1763.7s 45 
+1763.7s 46 [Parallel(n_jobs=2)]: Done  14 tasks      | elapsed: 28.1min
+2015.9s 47 [Parallel(n_jobs=2)]: Done  21 tasks      | elapsed: 32.3min
+2015.9s 48 
+2015.9s 49 [Parallel(n_jobs=2)]: Done  21 tasks      | elapsed: 32.3min
+2325.7s 50 [Parallel(n_jobs=2)]: Done  30 out of  30 | elapsed: 37.5min finished
+2325.7s 51 
+2325.7s 52 [Parallel(n_jobs=2)]: Done  30 out of  30 | elapsed: 37.5min finished
+2326.5s 53 construction grid: 30 jobs in 37.5 min
+2326.7s 54 grid runs: 1080 | random-matched: 720 | ablation: 80 | interventions: 1280
+2326.8s 55 [38.4 min] saved Table01_RQ1_graph_multiverse_statistics
+2330.4s 56 [38.5 min] saved Fig01_RQ1_gain_heatmap
+2332.0s 57 [38.5 min] saved Fig02_RQ1_specification_curve
+2332.3s 58 [38.5 min] saved Table02A_RQ1_construction_envelope
+2332.3s 59 [38.5 min] saved Table02B_RQ1_rank_stability_variance
+2332.4s 60 [38.5 min] saved Table03_RQ2_associated_field_screening
+2333.3s 61 [38.5 min] saved Fig03_RQ2_excess_sensitive_homophily
+2334.1s 62 [38.6 min] saved Fig04_RQ2_sensitive_probe_propagation
+2334.2s 63 [38.6 min] saved Table04_RQ2_crossed_feature_topology_ablation
+2336.1s 64 [38.6 min] saved Fig05_RQ3_legitimacy_rank_ecdf
+2336.2s 65 [38.6 min] saved Table05_RQ3_admissibility_audit_card
+2337.7s 66 [38.6 min] saved Fig06_RQ3_admissible_vs_random_retrained
+2337.9s 67 [38.6 min] saved Table06_RQ3_fixed_model_edge_interventions
+2338.6s 68 [38.6 min] saved Table07_RQ4_validation_locked_selection
+2340.0s 69 [38.7 min] saved Fig07_RQ4_validation_test_agreement
+2342.6s 70 [38.7 min] saved Fig08_RQ4_utility_budget_sensitivity
+2342.9s 71 [38.7 min] saved Table08_RQ4_selection_stability_and_regret
+2343.0s 72 [38.7 min] deployment: starting 10 jobs
+2343.2s 73 [Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+2343.2s 74 
+2343.2s 75 [Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+2489.9s 76 [Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:  2.4min
+2489.9s 77 
+2489.9s 78 [Parallel(n_jobs=2)]: Done   1 tasks      | elapsed:  2.4min
+2628.3s 79 [Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  4.8min
+2628.3s 80 
+2628.3s 81 [Parallel(n_jobs=2)]: Done   4 tasks      | elapsed:  4.8min
+2772.9s 82 [Parallel(n_jobs=2)]: Done  10 out of  10 | elapsed:  7.2min finished
+2772.9s 83 
+2772.9s 84 [Parallel(n_jobs=2)]: Done  10 out of  10 | elapsed:  7.2min finished
+2773.7s 85 deployment: 10 jobs in 7.2 min
+2773.8s 86 deployment runs: 210 | stress evaluations: 2100
+2774.8s 87 [45.9 min] saved Fig09_RQ5_transductive_to_inductive
+2776.6s 88 [45.9 min] saved Fig10_RQ5_edge_deletion_robustness
+2776.8s 89 [45.9 min] saved Table09_RQ5_cross_dataset_agreement
+2896.4s 90 [47.9 min] saved Table10_RQ5_persistence_matrix
+2896.6s 91 [47.9 min] saved TableS3_reference_configuration_results
+2896.6s 92 [47.9 min] saved TableS4_method_verification
+2896.8s 93 [47.9 min] saved TableS5_RQ3_paired_audit_controls
+2896.8s 94 [47.9 min] saved TableS6_RQ4_controlled_selector_ablation
+2896.8s 95 [47.9 min] saved TableS7_RQ2_topology_only_probe
+2897.4s 96 Credit_full30000: 30000 records | ID SHA-256 5bc81dbc42fe0b86fd1c103f37dfa3de5bd7e8a1767fd1bd4a2471aa8be7a06e
+2898.6s 97 [48.0 min] Credit cohort and threshold sensitivity: subset_5000, split 11
+2991.6s 98 [49.5 min] Credit cohort and threshold sensitivity: subset_5000, split 23
+3098.0s 99 [51.3 min] Credit cohort and threshold sensitivity: subset_5000, split 37
+3184.4s 100 [52.7 min] Credit cohort and threshold sensitivity: subset_5000, split 47
+3283.7s 101 [54.4 min] Credit cohort and threshold sensitivity: subset_5000, split 59
+3392.9s 102 [56.2 min] Credit cohort and threshold sensitivity: full_30000, split 11
+4783.4s 103 [79.4 min] Credit cohort and threshold sensitivity: full_30000, split 23
+6124.7s 104 [101.7 min] Credit cohort and threshold sensitivity: full_30000, split 37
+7599.4s 105 [126.3 min] Credit cohort and threshold sensitivity: full_30000, split 47
+8847.9s 106 [147.1 min] Credit cohort and threshold sensitivity: full_30000, split 59
+10360.9s 107 [172.3 min] saved TableS10_credit_group_error_rates
+10361.1s 108 [172.3 min] saved TableS9_credit_paired_comparisons
+10361.2s 109 [172.3 min] saved TableS8_credit_operating_points
+10362.1s 110 [172.4 min] saved Fig11_credit_cohort_sensitivity
+10363.3s 111 [172.4 min] saved Fig12_credit_threshold_comparison
+10363.7s 112 33 figures and tables | ZIP: /kaggle/working/p10_results_v4.zip | elapsed: 172.4 min
+10369.4s 113 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+10369.4s 114 cells[i][c] = re.sub('\\\\\|', '|', cell)
+10369.6s 115 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+10369.6s 116 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+10370.6s 117 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+10370.8s 118 [NbConvertApp] Writing 1758322 bytes to __notebook__.ipynb
+10374.2s 119 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+10375.8s 120 [NbConvertApp] Support files will be in __results___files/
+10375.8s 121 [NbConvertApp] Making directory __results___files
+10375.8s 122 [NbConvertApp] Making directory __results___files
+10375.8s 123 [NbConvertApp] Making directory __results___files
+10375.8s 124 [NbConvertApp] Making directory __results___files
+10375.8s 125 [NbConvertApp] Making directory __results___files
+10375.8s 126 [NbConvertApp] Making directory __results___files
+10375.8s 127 [NbConvertApp] Making directory __results___files
+10375.8s 128 [NbConvertApp] Making directory __results___files
+10375.8s 129 [NbConvertApp] Making directory __results___files
+10375.8s 130 [NbConvertApp] Making directory __results___files
+10375.8s 131 [NbConvertApp] Making directory __results___files
+10375.8s 132 [NbConvertApp] Making directory __results___files
+10375.8s 133 [NbConvertApp] Writing 1191158 bytes to __results__.html
