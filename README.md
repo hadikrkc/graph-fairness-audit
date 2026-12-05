@@ -1,6 +1,6 @@
 # Constraint-aware auditing of fairness gains in tabular-to-graph learning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23982274.svg)](https://doi.org/10.5281/zenodo.23982274)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869155.svg)](https://doi.org/10.5281/zenodo.24869155)
 
 Group 14 · Mozzarella · Abdulhadi Kirkici and Yash Tiwari. Target journal: **AI and Ethics (Springer)**.
 
@@ -132,7 +132,11 @@ are recorded separately from the historical Kaggle provenance.
 Code is MIT licensed; see [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff).
 GitHub releases are archived through the existing Zenodo integration. Merely pushing a commit does not create
 a Zenodo version. The [concept DOI](https://doi.org/10.5281/zenodo.23982274) represents the version series;
-use the version-specific DOI linked from the v0.4.0 GitHub release when citing that executed run.
+cite v0.4.0 as [doi:10.5281/zenodo.24869155](https://doi.org/10.5281/zenodo.24869155).
+The [GitHub release](https://github.com/hadikrkc/graph-fairness-audit/releases/tag/v0.4.0) includes a complete code/results ZIP.
+The downloaded Zenodo archive contains all 165 tagged files byte-for-byte; both manifests (51 v3 and
+66 v4 assets) passed. This [post-publication verification](provenance/v4_publication_verification.json)
+was recorded after the tag and is supplied separately from the immutable archived snapshot.
 The preserved v0.3.0 archive is [doi:10.5281/zenodo.23982275](https://doi.org/10.5281/zenodo.23982275).
 
 The dated [v3 addendum](docs/methods_and_limitations_addendum.md), [correction log](docs/correction_log.md)

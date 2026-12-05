@@ -9,8 +9,11 @@ authors:
     given-names: Yash
 license: MIT
 version: "0.4.0"
-doi: 10.5281/zenodo.23982274
+doi: 10.5281/zenodo.24869155
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24869155
+    description: Executed v0.4.0 release
   - type: doi
     value: 10.5281/zenodo.23982274
     description: Concept DOI for all versions

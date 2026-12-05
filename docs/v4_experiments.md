@@ -127,4 +127,9 @@ The exact full-run URL, code/file hashes, observed completion state, environment
 recorded in `provenance/kaggle_v4.json` and `provenance/v4_result_verification.json`. The separate smoke
 record has no manuscript-evidence status. v3 files and their original 51-asset checksum inventory remain
 unchanged. The later check of the public v0.3.0 Zenodo archive is recorded separately from the historical
-November review statements. New GitHub/Zenodo publication happens only after the full-run checks pass.
+November review statements. The verified v0.4.0 release was published on 5 December 2026 at
+[GitHub](https://github.com/hadikrkc/graph-fairness-audit/releases/tag/v0.4.0) and
+[Zenodo](https://doi.org/10.5281/zenodo.24869155). All 165 files in the downloaded Zenodo archive
+match the immutable tag byte-for-byte, and both protected-asset manifests pass. The later
+`provenance/v4_publication_verification.json` record is a post-publication supplement, not a file
+retroactively inserted into the archived tag.

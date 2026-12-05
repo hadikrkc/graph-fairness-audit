@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "verification_date": "2026-12-05",
+  "github_release": "https://github.com/hadikrkc/graph-fairness-audit/releases/tag/v0.4.0",
+  "git_commit": "22658af972ac2b3afd318cfe66539ff81ea4edcc",
+  "zenodo_record": 24869155,
+  "zenodo_doi": "10.5281/zenodo.24869155",
+  "concept_doi": "10.5281/zenodo.23982274",
+  "zenodo_archive_url": "https://zenodo.org/api/records/24869155/files/hadikrkc/graph-fairness-audit-v0.4.0.zip/content",
+  "zenodo_archive_md5": "md5:7a919feeb7e6472bd8682eb6a95cddf9",
+  "zenodo_archive_sha256": "ad59ae9ec4e09f81c016040e5250bd873efd18964d908042dd098e4ec43a6a8a",
+  "zenodo_archive_bytes": 5697250,
+  "tracked_files_compared_byte_for_byte": 165,
+  "v3_protected_assets": 51,
+  "v4_protected_assets": 66,
+  "total_manifest_hash_checks": 117,
+  "archive_file_set_exactly_matches_tag": true,
+  "scope": "Every archived file compared byte-for-byte against the local v0.4.0 tag; both checksum manifests passed. The release asset ZIP and Zenodo ZIP have different wrappers but contain the same tagged repository files.",
+  "github_release_asset_sha256": "b1d87365e4de172a13c74d8e70b3081b95408a65751de715b73ddcd4363e2a83",
+  "github_release_asset_downloaded_and_matched": true,
+  "record_timing": "Written after the immutable v0.4.0 archive was downloaded and verified; available as a release attachment and a later main-branch documentation commit, not part of the original tag."
+}
