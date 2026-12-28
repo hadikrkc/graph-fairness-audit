@@ -1,6 +1,6 @@
 # Constraint-aware auditing of fairness gains in tabular-to-graph learning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869155.svg)](https://doi.org/10.5281/zenodo.24869155)
+Original experiments (v0.4.0) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869155.svg)](https://doi.org/10.5281/zenodo.24869155)
 
 Group 14 · Mozzarella · Abdulhadi Kirkici and Yash Tiwari. Target journal: **AI and Ethics (Springer)**.
 
@@ -9,12 +9,12 @@ The contribution is a declared edge-admissibility audit and a controlled evaluat
 selection and deployment choices. It is not a new state-of-the-art fair-GNN architecture, a causal fairness
 analysis, a legal compliance assessment or journal acceptance.
 
-## Additional analyses of the archived run
+## v0.5.0: Additional analyses of the archived run
 
 The [post hoc analysis](posthoc/README.md) uses six aggregate exports from v0.4.0 to
 reconstruct 19 derived tables and four figures. It includes a cross-version fix for
 tied recipe gains. The v0.4.0 DOI above identifies the original experiments only.
-For the additional analyses, cite the Git commit until a separate release is archived.
+For the additional analyses, cite version 0.5.0 and its version-specific identifier when available.
 No fitted results or operating points have changed.
 
 ## v0.4.0: Credit cohort and operating-point robustness
@@ -28,7 +28,7 @@ five-question audit and adds targeted checks requested in the [feedback conversa
 - add MLP-EO, using the same EO penalty and MLP backbone, as a fairness-aware tabular reference;
 - export group-by-outcome support and confusion counts on validation and test, and paired utility/fairness comparisons.
 
-The full v4 run is the reported source for this release. The prior v0.3.0 results are preserved separately and
+The full v4 run is the source for the fitted results. The prior v0.3.0 results are preserved separately and
 are not pooled with v4 or used to fill missing v4 experiments. The 1,200-person smoke cohort is a reduced
 execution check only; smoke results are not manuscript evidence. Full and subset cohorts overlap and use
 separately fitted splits/models, so their comparison is a descriptive within-source sensitivity analysis.

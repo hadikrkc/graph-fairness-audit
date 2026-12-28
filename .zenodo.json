@@ -1,7 +1,7 @@
 {
   "title": "Constraint-aware auditing of fairness gains in tabular-to-graph learning",
   "upload_type": "software",
-  "description": "Group 14 Mozzarella research software. Version 0.4.0 adds full-cohort Credit Default sensitivity, validation-selected operating points under a common utility floor, an MLP-EO tabular comparator and group-level error-rate exports. Source, executed notebook, figures, tables, raw results and verification records accompany the release. Earlier v0.3.0 remains a separate preserved release. The target journal is AI and Ethics (Springer); this is a software release, not journal acceptance.",
+  "description": "This version adds post hoc analyses of the archived v0.4.0 Credit and German Credit experiments. It includes scripts, a pinned analysis environment, six aggregate input references, 19 derived tables and four revised figures. The analyses compare the direction and magnitude of group error differences, threshold choices, split-to-split ranking stability, sampling variation and the utility cost of fairness interventions. Recipe-gain ties use ten-decimal rounding before average ranking. The training code, executed notebook, fitted results and original archives remain unchanged. No models were retrained.",
   "creators": [
     {
       "name": "Kirkici, Abdulhadi"
@@ -12,7 +12,7 @@
   ],
   "license": "mit-license",
   "access_right": "open",
-  "version": "v0.4.0",
+  "version": "v0.5.0",
   "keywords": [
     "algorithmic fairness",
     "graph construction",
