@@ -9,6 +9,14 @@ The contribution is a declared edge-admissibility audit and a controlled evaluat
 selection and deployment choices. It is not a new state-of-the-art fair-GNN architecture, a causal fairness
 analysis, a legal compliance assessment or journal acceptance.
 
+## Additional analyses of the archived run
+
+The [post hoc analysis](posthoc/README.md) uses six aggregate exports from v0.4.0 to
+reconstruct 19 derived tables and four figures. It includes a cross-version fix for
+tied recipe gains. The v0.4.0 DOI above identifies the original experiments only.
+For the additional analyses, cite the Git commit until a separate release is archived.
+No fitted results or operating points have changed.
+
 ## v0.4.0: Credit cohort and operating-point robustness
 
 The [v4 source notebook](notebooks/v4/Group14_Credit_Graph_Fairness_Audit_v4.ipynb) retains the original

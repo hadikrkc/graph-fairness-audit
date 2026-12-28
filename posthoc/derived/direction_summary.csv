@@ -1,0 +1,5 @@
+cohort,rule,n,up,cross,reverse_cross,mean_shift
+full_30000,fixed_0.5,30,30,30,0,3.50667457709
+full_30000,validation_selected,26,26,24,0,3.14209930053
+subset_5000,fixed_0.5,30,26,10,0,3.22189632883
+subset_5000,validation_selected,5,5,2,0,2.68018738098
