@@ -1,5 +1,7 @@
 # Constraint-aware auditing of fairness gains in tabular-to-graph learning
 
+Additional analyses (v0.5.0) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25757682.svg)](https://doi.org/10.5281/zenodo.25757682)
+
 Original experiments (v0.4.0) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869155.svg)](https://doi.org/10.5281/zenodo.24869155)
 
 Group 14 · Mozzarella · Abdulhadi Kirkici and Yash Tiwari. Target journal: **AI and Ethics (Springer)**.
@@ -14,7 +16,11 @@ analysis, a legal compliance assessment or journal acceptance.
 The [post hoc analysis](posthoc/README.md) uses six aggregate exports from v0.4.0 to
 reconstruct 19 derived tables and four figures. It includes a cross-version fix for
 tied recipe gains. The v0.4.0 DOI above identifies the original experiments only.
-For the additional analyses, cite version 0.5.0 and its version-specific identifier when available.
+For the additional analyses, cite [v0.5.0 on Zenodo](https://doi.org/10.5281/zenodo.25757682).
+The [GitHub release](https://github.com/hadikrkc/graph-fairness-audit/releases/tag/v0.5.0)
+includes a full code and results ZIP with its checksum. All 196 files in the Zenodo
+archive match the tagged repository. See the [verification record](provenance/v5_publication_verification.json)
+for both downloads and the three checksum manifests.
 No fitted results or operating points have changed.
 
 ## v0.4.0: Credit cohort and operating-point robustness
@@ -142,7 +148,7 @@ GitHub releases are archived through the existing Zenodo integration. Merely pus
 a Zenodo version. The [concept DOI](https://doi.org/10.5281/zenodo.23982274) represents the version series;
 cite v0.4.0 as [doi:10.5281/zenodo.24869155](https://doi.org/10.5281/zenodo.24869155).
 The [GitHub release](https://github.com/hadikrkc/graph-fairness-audit/releases/tag/v0.4.0) includes a complete code/results ZIP.
-The downloaded Zenodo archive contains all 165 tagged files byte-for-byte; both manifests (51 v3 and
+The downloaded v0.4.0 Zenodo archive contains all 165 tagged files byte-for-byte; both manifests (51 v3 and
 66 v4 assets) passed. This [post-publication verification](provenance/v4_publication_verification.json)
 was recorded after the tag and is supplied separately from the immutable archived snapshot.
 The preserved v0.3.0 archive is [doi:10.5281/zenodo.23982275](https://doi.org/10.5281/zenodo.23982275).

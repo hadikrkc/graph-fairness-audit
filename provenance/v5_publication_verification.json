@@ -1,0 +1,25 @@
+{
+  "status": "verified",
+  "verification_date": "2026-12-29",
+  "github_release": "https://github.com/hadikrkc/graph-fairness-audit/releases/tag/v0.5.0",
+  "git_commit": "04bddff9d000de9aae77fc97e7e1767572cd57ad",
+  "zenodo_record": 25757682,
+  "zenodo_doi": "10.5281/zenodo.25757682",
+  "concept_doi": "10.5281/zenodo.23982274",
+  "zenodo_archive_url": "https://zenodo.org/api/records/25757682/files/hadikrkc/graph-fairness-audit-v0.5.0.zip/content",
+  "zenodo_archive_md5": "md5:4cbcdeb358d5d812421f74a9164d8779",
+  "zenodo_archive_sha256": "646ad86c023aac24cdb78ea16629346aa0054ee090398b18c52220d9a3a1981e",
+  "zenodo_archive_bytes": 5955054,
+  "tracked_files_compared_byte_for_byte": 196,
+  "manifest_entries_checked": {
+    "provenance/SHA256SUMS": 51,
+    "provenance/SHA256SUMS-v4": 66,
+    "posthoc/SHA256SUMS": 35
+  },
+  "total_manifest_hash_checks": 152,
+  "archive_file_set_exactly_matches_tag": true,
+  "github_release_asset_sha256": "f890b950c28e5c3995507020ee7ed3ba85e93916dbd7e358f6ebfacb26e3623c",
+  "github_release_asset_downloaded_and_matched": true,
+  "scope": "The two downloaded ZIPs match the tagged repository file for file. The archives use different wrappers. No model fits were rerun.",
+  "record_timing": "Verified after publication. This record and DOI updates on main are outside the immutable archive."
+}
